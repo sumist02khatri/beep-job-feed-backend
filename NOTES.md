@@ -9,3 +9,4 @@
 - Kept the original tests unchanged.
 - Used FastAPI and Uvicorn for the backend API.
 - Did not build the frontend because I chose the Backend track.
+- Deployed on Render for api docs :- https://beep-job-feed-backend-f846.onrender.com/docs
